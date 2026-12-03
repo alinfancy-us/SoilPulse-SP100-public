@@ -13,7 +13,7 @@ The main advertisement carries the BTHome service data and the shortened local n
 | `40` | BTHome device info: version 2, unencrypted, non-triggered |
 | `01 <u8>` | Battery percent |
 | `02 <s16>` | Temperature in 0.01 °C |
-| `03 <u16>` | Moisture in 0.01% |
+| `14 <u16>` | Moisture in 0.01% |
 | `08 "SoilPulse"` | Shortened local name |
 
 The scan response adds the 128-bit primary service UUID and the complete local name. Pairing is not required and BTHome payloads are not encrypted.

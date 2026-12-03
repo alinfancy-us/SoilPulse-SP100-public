@@ -47,11 +47,11 @@ The black probe carries the dashboard QR code and the `OPTIMAL DEPTH` line. The 
 
 The sensor advertises battery, temperature and moisture using the public BTHome v2 format. Home Assistant reads these values directly; no pairing is required.
 
-| Object | Value | Unit |
-| --- | --- | --- |
-| Battery | Unsigned 8-bit | 1% per step |
-| Temperature | Signed 16-bit, little-endian | 0.01 °C per step |
-| Moisture | Unsigned 16-bit, little-endian | 0.01% per step |
+| Object | ID | Value | Unit |
+| --- | --- | --- | --- |
+| Battery | `0x01` | Unsigned 8-bit | 1% per step |
+| Temperature | `0x02` | Signed 16-bit, little-endian | 0.01 °C per step |
+| Moisture | `0x14` | Unsigned 16-bit, little-endian | 0.01% per step |
 
 The 128-bit GATT service UUID is `749b53b7-2662-4658-9fb4-e47241816727`. Byte-level layouts are in [docs/webble-gatt.md](docs/webble-gatt.md).
 
